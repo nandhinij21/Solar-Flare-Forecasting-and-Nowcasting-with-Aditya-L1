@@ -1,0 +1,18 @@
+study_period:
+  start: 2026-05-01
+  end: 2026-06-30
+split:
+  train_end: 2026-06-05
+  val_end: 2026-06-19
+dropped_days: [2026-05-22, 2026-06-09]
+random_seed: 42
+hel1os_features:
+  - cdte1_5_20keV
+  - cdte2_5_20keV
+  - cdte1_20_30keV
+  - cdte2_20_30keV
+  - cdte1_30_40keV
+  - cdte2_30_40keV
+  - cdte1_40_60keV
+  - czt1_20_40keV
+  - czt2_20_40keV

@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+astropy
+xarray
+netCDF4
+h5netcdf
+h5py
+matplotlib
+scikit-learn
+pyyaml

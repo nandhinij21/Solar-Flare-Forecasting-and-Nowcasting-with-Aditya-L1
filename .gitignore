@@ -1,0 +1,20 @@
+make_project.py
+
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# Data (never commit: large, owned by ISRO/NOAA)
+data/raw/
+data/interim/
+*.zip
+*.gz
+*.fits
+*.fits.gz
+*.nc
+*.lc
+*.pi
+*.gti
