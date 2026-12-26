@@ -1,0 +1,19 @@
+{
+  "band": "5_20",
+  "detector": {
+    "bin_s": 60,
+    "smooth_bins": 3,
+    "bg_window_min": 240,
+    "bg_quantile": 0.5,
+    "k": 24,
+    "rel_prom": 0.2,
+    "start_frac": 0.1,
+    "end_frac": 0.5,
+    "min_duration_s": 60,
+    "min_valid_before_min": 10,
+    "max_decay_h": 4.0,
+    "noise_rate_floor": 0.23286299820974277
+  },
+  "noise_rate_floor_counts_per_s": 0.23286299820974277,
+  "tuning_recall_min_flux": 3e-06
+}

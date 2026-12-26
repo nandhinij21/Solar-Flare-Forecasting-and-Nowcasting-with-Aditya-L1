@@ -1,0 +1,11 @@
+split,group,flares,detected,detection_rate_pct
+train,A-B,29,7,24
+train,C1-C2.9,198,136,69
+train,C3-C9.9,58,54,93
+train,M and above,14,13,93
+train,ALL flares,299,210,70
+validation,A-B,36,5,14
+validation,C1-C2.9,53,42,79
+validation,C3-C9.9,11,10,91
+validation,M and above,1,1,100
+validation,ALL flares,101,58,57

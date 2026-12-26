@@ -1,0 +1,22 @@
+{
+  "detector": {
+    "bin_s": 10,
+    "smooth_bins": 3,
+    "bg_window_min": 120,
+    "bg_quantile": 0.05,
+    "k": 12,
+    "rel_prom": 0.4,
+    "start_frac": 0.1,
+    "end_frac": 0.5,
+    "min_duration_s": 60,
+    "min_valid_before_min": 10,
+    "max_decay_h": 4.0
+  },
+  "match_tolerance_s": 300,
+  "class_calibration": {
+    "intercept": -6.756561184048303,
+    "slope": 0.6608097764816937,
+    "n_fit": 236,
+    "formula": "log10(GOES flux) = intercept + slope * log10(SoLEXS peak excess)"
+  }
+}
