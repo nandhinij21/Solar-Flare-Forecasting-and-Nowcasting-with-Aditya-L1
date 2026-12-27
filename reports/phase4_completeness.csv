@@ -1,0 +1,5 @@
+bucket,goes_flares,in_master,completeness_pct,master_flares,matched_to_goes,reliability_pct
+A-B,65,33,51.0,61,34,56.0
+C1-C2.9,251,216,86.0,244,196,80.0
+C3-C9.9,69,61,88.0,66,63,95.0
+M and above,15,14,93.0,16,16,100.0

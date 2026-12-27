@@ -1,0 +1,5 @@
+bucket,both,soft_only,total,share_seen_by_both_pct
+A-B,12,49,61,20.0
+C1-C2.9,180,64,244,74.0
+C3-C9.9,64,2,66,97.0
+M and above,16,0,16,100.0
