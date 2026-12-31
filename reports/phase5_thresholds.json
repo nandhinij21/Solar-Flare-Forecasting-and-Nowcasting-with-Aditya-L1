@@ -1,0 +1,15 @@
+{
+  "horizon_min": 30,
+  "thresholds": {
+    "soft_only": {
+      "tss_optimal": 0.1221,
+      "fpr_10pct": 0.16541474906366133,
+      "fpr_30pct": 0.12950243523608518
+    },
+    "combined": {
+      "tss_optimal": 0.1101,
+      "fpr_10pct": 0.16974872425337972,
+      "fpr_30pct": 0.1303688307575564
+    }
+  }
+}

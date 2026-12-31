@@ -1,0 +1,7 @@
+split,horizon_min,TSS_difference,low95,high95
+validation,15,0.032,-0.025,0.08
+validation,30,0.015,-0.03,0.071
+validation,60,-0.002,-0.03,0.025
+test,15,0.009,-0.021,0.036
+test,30,-0.025,-0.063,0.027
+test,60,-0.021,-0.085,0.038
